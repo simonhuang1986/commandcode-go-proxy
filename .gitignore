@@ -1,0 +1,12 @@
+# runtime output
+proxy.log
+node_modules/
+.env
+.env.*
+*.local
+
+# local credentials
+credentials.json
+
+# local mock/test snapshot (contains machine-local paths)
+mock-request.json
